@@ -1,0 +1,38 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-09T05:57:44.328+09:00",
+      "bytes": 579627390
+    },
+    {
+      "timestamp": "2026-12-09T11:37:12.398+09:00",
+      "bytes": 579627390
+    },
+    {
+      "timestamp": "2026-12-09T11:50:48.079+09:00",
+      "bytes": 579627390
+    },
+    {
+      "timestamp": "2026-12-09T13:19:50.063+09:00",
+      "bytes": 580267659
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\MSAB_PD_raw_topojson\\paths.config.json"
+  },
+  "pagedDatasets": {}
+}
